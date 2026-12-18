@@ -1,4 +1,5 @@
 {
+	"name": "clicker",
 	"scripts": {
 		"start": "ng serve",
 		"build": "ng build"
